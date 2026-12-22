@@ -1,0 +1,10 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "DevOps Lecture 08 - CI/CD with GitHub Actions",
+  "main": "app.js",
+  "private": true,
+  "scripts": {
+    "start": "node app.js"
+  }
+}
