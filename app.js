@@ -5,7 +5,7 @@ const name = process.env.STUDENT_NAME || 'Student';
 const rollNo = process.env.ROLL_NO || '';
 
 // Homework task 4: change this text, push, and the pipeline runs again
-const message = 'Hello from my CI/CD pipeline!';
+const message = 'Hello, this is my updated app!';
 
 const server = http.createServer((req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
